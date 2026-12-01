@@ -11,6 +11,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0189-rotate-array](https://github.com/aayush2317/DSA-Leetcode/tree/master/0189-rotate-array) |
 | [0202-happy-number](https://github.com/aayush2317/DSA-Leetcode/tree/master/0202-happy-number) |
 | [0258-add-digits](https://github.com/aayush2317/DSA-Leetcode/tree/master/0258-add-digits) |
+| [0263-ugly-number](https://github.com/aayush2317/DSA-Leetcode/tree/master/0263-ugly-number) |
 | [0268-missing-number](https://github.com/aayush2317/DSA-Leetcode/tree/master/0268-missing-number) |
 | [0326-power-of-three](https://github.com/aayush2317/DSA-Leetcode/tree/master/0326-power-of-three) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/aayush2317/DSA-Leetcode/tree/master/0453-minimum-moves-to-equal-array-elements) |
