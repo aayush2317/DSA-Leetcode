@@ -236,6 +236,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0050-powx-n](https://github.com/aayush2317/DSA-Leetcode/tree/master/0050-powx-n) |
+| [0206-reverse-linked-list](https://github.com/aayush2317/DSA-Leetcode/tree/master/0206-reverse-linked-list) |
 | [0326-power-of-three](https://github.com/aayush2317/DSA-Leetcode/tree/master/0326-power-of-three) |
 | [0509-fibonacci-number](https://github.com/aayush2317/DSA-Leetcode/tree/master/0509-fibonacci-number) |
 ## Memoization
@@ -680,6 +681,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0141-linked-list-cycle](https://github.com/aayush2317/DSA-Leetcode/tree/master/0141-linked-list-cycle) |
 | [0142-linked-list-cycle-ii](https://github.com/aayush2317/DSA-Leetcode/tree/master/0142-linked-list-cycle-ii) |
+| [0206-reverse-linked-list](https://github.com/aayush2317/DSA-Leetcode/tree/master/0206-reverse-linked-list) |
 | [0237-delete-node-in-a-linked-list](https://github.com/aayush2317/DSA-Leetcode/tree/master/0237-delete-node-in-a-linked-list) |
 | [0876-middle-of-the-linked-list](https://github.com/aayush2317/DSA-Leetcode/tree/master/0876-middle-of-the-linked-list) |
 <!---LeetCode Topics End-->
