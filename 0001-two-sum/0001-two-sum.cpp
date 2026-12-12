@@ -1,19 +1,19 @@
 class Solution {
 public:
     vector<int> twoSum(vector<int>& nums, int target) {
-        vector<int> arr;
+        unordered_map<int,int> mp;
+        vector<int> ans;
         for(int i=0;i<nums.size();i++)
         {
-            for(int j=i+1;j<nums.size();j++)
+            int complement=target-nums[i];
+            if(mp.find(complement)!=mp.end())
             {
-                if(nums[i]+nums[j]==target)
-                {
-                    arr.push_back(i);
-                    arr.push_back(j);
-                    break;
-                }
+                ans.push_back(i);
+                ans.push_back(mp[complement]);
+                return ans;
             }
+            mp[nums[i]]=i;
         }
-        return arr;
+        return ans;
     }
 };
