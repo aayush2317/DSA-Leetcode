@@ -1,25 +1,21 @@
 class Solution {
 public:
     int search(vector<int>& nums, int target) {
+        int n=nums.size();
         int lb=0;
-        int ub=nums.size()-1;
-        int mid=(lb+ub)/2;
+        int ub=n-1;
         while(lb<=ub)
         {
-        if(nums[mid]==target)
-        {
-            return mid;
-        }
-        else if(nums[mid]<target)
-        {
-            lb=mid+1;
-            mid=(lb+ub)/2;
-        }
-        else
-        {
-            ub=mid-1;
-            mid=(lb+ub)/2;
-        }
+            int mid=lb+(ub-lb)/2;
+            if(nums[mid]>target)
+            {
+                ub=mid-1;
+            }
+            else if(nums[mid]<target)
+            {
+                lb=mid+1;
+            }
+            else return mid;
         }
         return -1;
     }
