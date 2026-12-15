@@ -2,25 +2,34 @@ class Solution {
 public:
     int search(vector<int>& nums, int target) {
         int n=nums.size();
-        int low=0;
-        int high=n-1;
-        while(low<=high)
+        int lb=0;
+        int ub=n-1;
+        while(lb<=ub)
         {
-            int mid=(low+high)/2;
+            int mid=lb+(ub-lb)/2;
             if(nums[mid]==target)
             {
                 return mid;
             }
-            if(nums[low]<=nums[mid])
+            if(nums[lb]<=nums[mid])
             {
-                if(nums[low]<=target && target<=nums[mid]) high=mid-1;
-                else low=mid+1;
+                if(nums[lb]<=target && nums[mid]>target)
+                {
+                    ub=mid-1;
+                }
+                else lb=mid+1;
             }
-            else if(nums[mid]<=target && target<=nums[high])
+            else
             {
-                low=mid+1;
+                if(nums[mid]<target && nums[ub]>=target)
+                {
+                    lb=mid+1;
+                }
+                else
+                {
+                    ub=mid-1;
+                }
             }
-            else high=mid-1;
         }
         return -1;
     }
