@@ -4,21 +4,27 @@ public:
         int n=nums.size();
         int low=0;
         int high=n-1;
-        int ans=INT_MAX;
+        int mini=INT_MAX;
         while(low<=high)
         {
-            int mid=(low+high)/2;
+            int mid=low+(high-low)/2;
+            if(nums[low]<=nums[high])
+            {
+                mini=min(mini,nums[low]);
+                break;
+            }
             if(nums[low]<=nums[mid])
             {
-                ans=min(ans,nums[low]);
+                mini=min(mini,nums[low]);
                 low=mid+1;
             }
-            else if(nums[mid]<=nums[high])
+            else
             {
-                ans=min(ans,nums[mid]);
+                mini=min(mini,nums[mid]);
                 high=mid-1;
             }
+            
         }
-        return ans;
+        return mini;
     }
 };
