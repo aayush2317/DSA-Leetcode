@@ -1,15 +1,15 @@
 class Solution {
 public:
     bool searchMatrix(vector<vector<int>>& matrix, int target) {
+        int rows=matrix.size();
+        int cols=matrix[0].size();
         int low=0;
-        int m=matrix[0].size();
-        int n=matrix.size();
-        int high=n*m-1;
+        int high=rows*cols-1;
         while(low<=high)
         {
-            int mid=(low+high)/2;
-            int row=mid/m;
-            int col=mid%m;
+            int mid=low+(high-low)/2;
+            int row=mid/cols;
+            int col=mid%cols;
             if(matrix[row][col]==target)
             {
                 return true;
