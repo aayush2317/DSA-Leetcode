@@ -1,40 +1,38 @@
 class Solution {
 public:
     int shipWithinDays(vector<int>& weights, int days) {
-        int n=weights.size();
         int low=0;
-        for(int i=0;i<n;i++)
+        for(int i=0;i<weights.size();i++)
         {
             low=max(low,weights[i]);
         }
         int high=0;
-        for(int i=0;i<n;i++)
+        for(int i=0;i<weights.size();i++)
         {
             high+=weights[i];
         }
+        int ans=INT_MAX;
         while(low<=high)
         {
-            int mid=(low+high)/2;
-            int daysneeded=1;
-            int sum=0;
-            for(int i=0;i<n;i++)
+            int mid=low+(high-low)/2;
+            int currload=0;
+            int dayscount=1;
+            for(int i=0;i<weights.size();i++)
             {
-                if(sum+weights[i]<=mid)
+                if(currload+weights[i]>mid)
                 {
-                    sum+=weights[i];
+                    dayscount++;
+                    currload=weights[i];
                 }
-                else
-                {
-                    daysneeded++;
-                    sum = weights[i];
-                }
+                else currload+=weights[i];
             }
-            if(daysneeded<=days)
+            if(dayscount<=days)
             {
+                ans=min(ans,mid);
                 high=mid-1;
             }
             else low=mid+1;
         }
-        return low;
+        return ans;
     }
 };
