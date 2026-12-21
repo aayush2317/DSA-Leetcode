@@ -103,6 +103,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0560-subarray-sum-equals-k](https://github.com/aayush2317/DSA-Leetcode/tree/master/0560-subarray-sum-equals-k) |
 | [0645-set-mismatch](https://github.com/aayush2317/DSA-Leetcode/tree/master/0645-set-mismatch) |
 | [0704-binary-search](https://github.com/aayush2317/DSA-Leetcode/tree/master/0704-binary-search) |
+| [0739-daily-temperatures](https://github.com/aayush2317/DSA-Leetcode/tree/master/0739-daily-temperatures) |
 | [0817-linked-list-components](https://github.com/aayush2317/DSA-Leetcode/tree/master/0817-linked-list-components) |
 | [0860-lemonade-change](https://github.com/aayush2317/DSA-Leetcode/tree/master/0860-lemonade-change) |
 | [0867-transpose-matrix](https://github.com/aayush2317/DSA-Leetcode/tree/master/0867-transpose-matrix) |
@@ -575,6 +576,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0155-min-stack](https://github.com/aayush2317/DSA-Leetcode/tree/master/0155-min-stack) |
 | [0234-palindrome-linked-list](https://github.com/aayush2317/DSA-Leetcode/tree/master/0234-palindrome-linked-list) |
 | [0678-valid-parenthesis-string](https://github.com/aayush2317/DSA-Leetcode/tree/master/0678-valid-parenthesis-string) |
+| [0739-daily-temperatures](https://github.com/aayush2317/DSA-Leetcode/tree/master/0739-daily-temperatures) |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/aayush2317/DSA-Leetcode/tree/master/0921-minimum-add-to-make-parentheses-valid) |
 | [1111-maximum-nesting-depth-of-two-valid-parentheses-strings](https://github.com/aayush2317/DSA-Leetcode/tree/master/1111-maximum-nesting-depth-of-two-valid-parentheses-strings) |
 | [1541-minimum-insertions-to-balance-a-parentheses-string](https://github.com/aayush2317/DSA-Leetcode/tree/master/1541-minimum-insertions-to-balance-a-parentheses-string) |
@@ -708,6 +710,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0042-trapping-rain-water](https://github.com/aayush2317/DSA-Leetcode/tree/master/0042-trapping-rain-water) |
+| [0739-daily-temperatures](https://github.com/aayush2317/DSA-Leetcode/tree/master/0739-daily-temperatures) |
 | [2104-sum-of-subarray-ranges](https://github.com/aayush2317/DSA-Leetcode/tree/master/2104-sum-of-subarray-ranges) |
 ## Least Common Multiple
 |  |
