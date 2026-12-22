@@ -1,0 +1,23 @@
+class Solution {
+public:
+    vector<int> nextGreaterElements(vector<int>& nums) {
+        int n=nums.size();
+        vector<int> ans(n,-1);
+        stack<int> st;
+        st.push(0);
+        for(int i=1;i<2*n;i++)
+        {
+            int index=i%n;
+            while(!st.empty() && nums[index]>nums[st.top()])
+            {
+                ans[st.top()]=nums[index];
+                st.pop();
+            }
+            if(i<n){
+                st.push(index);
+            }
+        }
+        
+        return ans;
+    }
+};
