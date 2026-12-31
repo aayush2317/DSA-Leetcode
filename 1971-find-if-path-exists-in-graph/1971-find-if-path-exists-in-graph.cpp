@@ -1,25 +1,20 @@
 class Solution {
 public:
-    bool bfs(int source,int destination,vector<vector<int>>& adj,vector<int>& visited)
+    bool bfs(int node,int destination,vector<vector<int>>& adj,vector<int>& visited)
     {
-        queue<int> q;
-        q.push(source);
-        visited[source]=1;
-        while(!q.empty())
+       if(node==destination) return true;
+       visited[node]=1;
+       for(int neighbour:adj[node])
+       {
+        if(!visited[neighbour])
         {
-            int node=q.front();
-            q.pop();
-            if(node==destination) return true;
-            for(int neighbour:adj[node])
+            if(bfs(neighbour,destination,adj,visited))
             {
-                if(!visited[neighbour])
-                {
-                    visited[neighbour]=1;
-                    q.push(neighbour);
-                }
+                return true;
             }
         }
-        return false;
+       }
+       return false;
     }
     bool validPath(int n, vector<vector<int>>& edges, int source, int destination) {
         vector<vector<int>> adj(n);
